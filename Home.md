@@ -7,3 +7,4 @@
   * [BlockXray](https://github.com/Cat7373/Cat-Cheats/wiki/BlockXray)
 * [感谢项目](https://github.com/Cat7373/Cat-Cheats/wiki/%E6%84%9F%E8%B0%A2%E9%A1%B9%E7%9B%AE)
 * [TODO](https://github.com/Cat7373/Cat-Cheats/wiki/TODO)
+* [开发笔记](https://github.com/Cat7373/Cat-Cheats/wiki/%E5%BC%80%E5%8F%91%E7%AC%94%E8%AE%B0)
